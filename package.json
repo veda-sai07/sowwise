@@ -1,0 +1,30 @@
+{
+  "name": "think-before-you-sow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource/noto-sans": "^5.3.1",
+    "@fontsource/noto-sans-devanagari": "^5.3.2",
+    "@fontsource/noto-sans-telugu": "^5.3.1",
+    "i18next": "^27.2.15",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  }
+}
