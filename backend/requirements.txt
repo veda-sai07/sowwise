@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+sqlalchemy
+# For MySQL later: pip install pymysql, then set DATABASE_URL=mysql+pymysql://user:pass@localhost/sowwise

@@ -1,0 +1,7 @@
+{
+  "chilli":    {"harvest_months": [2, 3, 4],       "yield_q_per_acre": 20, "cost_per_acre": 120000, "normal_share": 0.25},
+  "cotton":    {"harvest_months": [10, 11, 12, 1], "yield_q_per_acre": 9,  "cost_per_acre": 40000,  "normal_share": 0.35},
+  "maize":     {"harvest_months": [10, 11],        "yield_q_per_acre": 28, "cost_per_acre": 28000,  "normal_share": 0.15},
+  "turmeric":  {"harvest_months": [2, 3, 4],       "yield_q_per_acre": 22, "cost_per_acre": 120000, "normal_share": 0.10},
+  "groundnut": {"harvest_months": [10, 11],        "yield_q_per_acre": 11, "cost_per_acre": 35000,  "normal_share": 0.15}
+}
