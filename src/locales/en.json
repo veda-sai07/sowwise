@@ -1,0 +1,153 @@
+{
+  "app": {
+    "name": "SowWise",
+    "tagline": "Think before you sow"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "welcome": {
+    "title": "Check the risk before you sow",
+    "body": "See past prices and what nearby farmers plan to grow, so you can choose your crop with less risk.",
+    "start": "Get started",
+    "chartSowing": "Price when you sow",
+    "chartHarvest": "Price at harvest",
+    "chartNote": "Everyone sows the same crop, and the price falls.",
+    "p1": "See how harvest prices moved in past years",
+    "p2": "Check what nearby farmers plan to grow",
+    "p3": "Get safer crop options, with voice help"
+  },
+  "form": {
+    "title": "Tell us about your farm",
+    "district": "District",
+    "crop": "Crop you plan to grow",
+    "acres": "Land size (acres)",
+    "cost": "Expected cost per acre (₹)",
+    "select": "Select",
+    "submit": "Check risk",
+    "back": "Back",
+    "costHint": "Cost for one acre, for example 120000",
+    "costHigh": "This looks high for one acre. Please check the number."
+  },
+  "errors": {
+    "required": "Please fill this field",
+    "number": "Enter a number greater than 0"
+  },
+  "result": {
+    "title": "Your details",
+    "edit": "Change details",
+    "district": "District",
+    "crop": "Crop",
+    "acres": "Land size",
+    "cost": "Cost per acre",
+    "acresUnit": "acres",
+    "loading": "Checking the risk…",
+    "error": "Could not reach the server. Start the backend and try again.",
+    "retry": "Try again"
+  },
+  "districts": {
+    "guntur": "Guntur",
+    "khammam": "Khammam",
+    "warangal": "Warangal",
+    "mahabubabad": "Mahabubabad",
+    "kurnool": "Kurnool",
+    "prakasam": "Prakasam"
+  },
+  "crops": {
+    "chilli": "Chilli",
+    "cotton": "Cotton",
+    "maize": "Maize",
+    "turmeric": "Turmeric",
+    "groundnut": "Groundnut",
+    "paddy": "Paddy"
+  },
+  "risk": {
+    "level": {
+      "low": "Low risk",
+      "medium": "Medium risk",
+      "high": "High risk"
+    },
+    "summary": {
+      "low": "This crop looks fairly safe based on past prices and nearby plans.",
+      "medium": "There is some risk. Look at the details below before you decide.",
+      "high": "Think carefully before sowing this crop. Look at the reasons below."
+    }
+  },
+  "components": {
+    "price": "Price swings",
+    "supply": "Nearby farmers growing the same crop",
+    "cost": "Cost against income"
+  },
+  "explain": {
+    "price": "In past years the harvest price fell by up to {{drop}}% in one year.",
+    "current": "The price now is {{pct}}% above the usual harvest price. It may not last until harvest.",
+    "supply": "{{share}}% of planned land here is for this crop. A normal year is about {{normal}}%.",
+    "cost": "In a low-price year, income per acre is about ₹{{income}}, against your cost of ₹{{cost}}."
+  },
+  "chart": {
+    "prices": "Harvest-time price (₹ thousand per quintal)",
+    "plans": "What farmers nearby plan to grow",
+    "usual": "Usual: {{normal}}%"
+  },
+  "alt": {
+    "title": "Safer options",
+    "income": "Income per acre in a low-price year: ₹{{income}}",
+    "none": "This is already one of the safer options."
+  },
+  "share": {
+    "button": "Add my plan to the village",
+    "done": "Your plan is added. Other farmers here will now see it in their warning.",
+    "reset": "Reset demo data"
+  },
+  "note": {
+    "sample": "Sample data for demonstration"
+  },
+  "voice": {
+    "help": "Help",
+    "title": "Voice helper",
+    "close": "Close",
+    "stop": "Stop",
+    "listen": "Listen",
+    "ask": "Tap and speak",
+    "listening": "Listening…",
+    "hint": "Tap a question below, or tap the microphone and speak.",
+    "chipsTitle": "Ask me",
+    "youAsked": "You asked: {{q}}",
+    "noVoice": "This device has no voice for this language, so the text is shown instead.",
+    "micUnsupported": "Speaking a question needs Chrome. You can still tap a question.",
+    "micError": "Could not hear you. Please try again, or tap a question.",
+    "tourTitle": "New here?",
+    "tourBody": "Listen to a short guide on how to use SowWise.",
+    "tourStart": "Hear the guide",
+    "tourSkip": "Skip",
+    "q": {
+      "howto": "How do I use this?",
+      "risk": "What does risk mean?",
+      "supply": "Why do nearby farmers matter?",
+      "alternatives": "Which crops are safer?",
+      "data": "Is this real data?"
+    },
+    "tour": {
+      "welcome": "Welcome to SowWise. This app helps you check the risk before you sow. Tap Get started when you are ready.",
+      "form": "Choose your district and the crop you plan to grow. Enter your land size in acres, and your cost for one acre, for example one lakh twenty thousand. Then tap Check risk.",
+      "result": "Here is your result. The colour at the top shows the risk. Below are the reasons, the price history, what nearby farmers plan, and safer crops. Tap Listen to hear the result, or tap Help to ask me anything."
+    },
+    "a": {
+      "howto": "Choose your crop, enter your land size and your cost for one acre, then press Check risk. I will show the price history, what nearby farmers plan, and safer crops.",
+      "risk": "Risk shows how likely you are to lose money with this crop. Low means fairly safe. High means prices or supply could hurt you, so think carefully before sowing.",
+      "supply": "If many farmers nearby sow the same crop, there is too much of it at harvest and the price falls. We compare nearby plans with a normal year.",
+      "price": "We look at harvest-time prices in past years. Big swings, or a price that is very high today, mean the price may not hold until harvest.",
+      "cost": "We estimate your income in a low-price year and compare it with your cost for one acre. If income is close to or below your cost, the risk is higher.",
+      "language": "Use the three buttons at the top to change the language any time.",
+      "data": "This demo uses sample prices, not real market data. Real mandi prices will be added.",
+      "alternatives": "Safer crops for you: {{list}}.",
+      "noResult": "Check your crop first. Then I can tell you about safer options.",
+      "fallback": "I did not understand. Tap one of the questions below."
+    }
+  },
+  "meter": {
+    "aria": "Risk meter: {{score}} out of 100, {{level}}",
+    "low": "Low",
+    "high": "High"
+  }
+}
